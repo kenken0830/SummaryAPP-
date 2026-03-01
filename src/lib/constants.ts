@@ -1,0 +1,93 @@
+import type { ToolDef } from "@/types";
+
+export const TOOLS: ToolDef[] = [
+  {
+    id: "dashboard",
+    name: "ダッシュボード",
+    sub: "収益・KPI管理",
+    description: "日次・週次・月次の売上、アウトプット、広告費、ファネルをトラッキング",
+    href: "/dashboard",
+    hrefPrefix: "/dashboard",
+    icon: "BarChart3",
+    accentVar: "--color-tool-dashboard",
+    accentClass: "text-accent",
+  },
+  {
+    id: "aimovie",
+    name: "AI動画制作",
+    sub: "YouTube動画パイプライン",
+    description: "企画→台本→カット割り→公開まで7ステップ自動生成",
+    href: "/aimovie",
+    hrefPrefix: "/aimovie",
+    icon: "Film",
+    accentVar: "--color-tool-aimovie",
+    accentClass: "text-mauve",
+  },
+  {
+    id: "kiji",
+    name: "コンテンツ生成",
+    sub: "マルチ媒体量産",
+    description: "1テーマから note/YouTube/X/Instagram/LinkedIn/メルマガを同時生成",
+    href: "/kiji",
+    hrefPrefix: "/kiji",
+    icon: "PenTool",
+    accentVar: "--color-tool-kiji",
+    accentClass: "text-cyan",
+  },
+  {
+    id: "srt",
+    name: "字幕生成",
+    sub: "AI Whisper変換",
+    description: "音声・動画ファイルから縦型動画向けSRT字幕を自動生成",
+    href: "/srt",
+    hrefPrefix: "/srt",
+    icon: "Subtitles",
+    accentVar: "--color-tool-srt",
+    accentClass: "text-rose",
+  },
+  {
+    id: "video",
+    name: "動画編集",
+    sub: "FFmpegエディタ",
+    description: "ビデオセグメントのカット・結合・再エンコード",
+    href: "/video",
+    hrefPrefix: "/video",
+    icon: "Scissors",
+    accentVar: "--color-tool-video",
+    accentClass: "text-amber",
+  },
+  {
+    id: "ytdl",
+    name: "YTダウンロード",
+    sub: "YouTube DL",
+    description: "YouTube動画・音声を単体/チャンネル一括ダウンロード",
+    href: "/ytdl",
+    hrefPrefix: "/ytdl",
+    icon: "Download",
+    accentVar: "--color-tool-ytdl",
+    accentClass: "text-emerald",
+  },
+  {
+    id: "yt-pipeline",
+    name: "YouTube生成",
+    sub: "音楽動画パイプライン",
+    description: "音声ファイルからYouTube用Long動画+Shortsを自動生成",
+    href: "/yt-pipeline",
+    hrefPrefix: "/yt-pipeline",
+    icon: "Music",
+    accentVar: "--color-tool-yt-pipeline",
+    accentClass: "text-teal",
+  },
+];
+
+export const OUTPUT_CATEGORIES = [
+  "Shorts", "YouTube Long（雑学）", "YouTube Long（AI）",
+  "note", "X", "Medium EN", "LinkedIn",
+  "Manga（Shorts）", "Manga（1枚）", "App改善", "Pipeline改善",
+];
+
+export const REVENUE_CATEGORIES = [
+  "note（単品）", "note（マガジン）", "Udemy",
+  "アプリ/ツール MRR", "相談/実装", "アフィ",
+  "YouTube AdSense", "音楽", "漫画",
+];

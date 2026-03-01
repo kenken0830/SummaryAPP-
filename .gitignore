@@ -1,0 +1,23 @@
+# dependencies
+node_modules/
+
+# next.js
+.next/
+out_next/
+
+# env
+.env
+.env.*
+!.env.example
+
+# yt-pipeline working directories
+inbox/
+out/
+assets/*.png
+assets/*.jpg
+
+# screenshots
+*.png
+
+# playwright mcp
+.playwright-mcp/
